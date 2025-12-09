@@ -1,2 +1,2 @@
-# demo-project
-practice github first
+hello this is my first github readme
+author -Frost
